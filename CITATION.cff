@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article in preferred-citation and the software archive below."
+title: "Data Fusion based Lane Departure Warning Framework Using Fuzzy Logic (MATLAB Simulink Implementation)"
+type: software
+authors:
+  - family-names: Em
+    given-names: Poh Ping
+    affiliation: "Multimedia University, Malaysia"
+    email: ppem@mmu.edu.my
+version: v1.0
+date-released: 2021-08-24
+doi: 10.5281/zenodo.5241452
+license: MIT
+repository-code: "https://github.com/realone84/Data_Fusion-based_LDW"
+keywords:
+  - lane departure warning
+  - lane detection
+  - data fusion
+  - fuzzy logic
+  - vehicle dynamics
+  - yaw acceleration
+  - lateral offset ratio
+  - MATLAB Simulink
+  - Malaysia
+preferred-citation:
+  type: article
+  title: "Data fusion based lane departure warning framework using fuzzy logic"
+  authors:
+    - family-names: Em
+      given-names: Poh Ping
+    - family-names: Hossen
+      given-names: Jakir
+    - family-names: Wong
+      given-names: Eng Kiong
+  journal: "F1000Research"
+  volume: 10
+  start: 896
+  year: 2021
+  doi: 10.12688/f1000research.67209.1
+references:
+  - type: article
+    title: "A Malaysian Urban and Highway Driving Dataset for Lane Detection and Lane Departure Warning Research"
+    authors:
+      - family-names: Em
+        given-names: Poh Ping
+    journal: "IEEE Open Journal of Intelligent Transportation Systems"
+    volume: 7
+    start: 3004
+    end: 3013
+    year: 2026
+    doi: 10.1109/OJITS.2026.3756249
